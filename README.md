@@ -87,8 +87,8 @@
 
 <!--
 HƯỚNG DẪN THÊM ẢNH VIETQR (chỉ mất 30 giây trên web GitHub):
-1. Vào thư mục `assets/` trên repo này -> bấm "Add file" -> "Upload files" -> tải ảnh QR tài khoản ngân hàng phụ của bạn lên với tên `vietqr.png` rồi Commit.
-2. Mở sửa file `README.md` này, xóa dòng dấu comment `<!--` và `-->` quanh thẻ <img> bên dưới, rồi điền thông tin tài khoản phụ nếu muốn.
+1. Vào thư mục assets/ trên repo này -> bấm "Add file" -> "Upload files" -> tải ảnh QR tài khoản ngân hàng phụ của bạn lên với tên vietqr.png rồi Commit.
+2. Mở sửa file README.md này, bỏ 2 dòng ghi chú HTML bao quanh thẻ <img> bên dưới, rồi điền thông tin tài khoản phụ nếu muốn.
 -->
 
 <!--
