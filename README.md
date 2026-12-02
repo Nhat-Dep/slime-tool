@@ -1,58 +1,54 @@
-# 🐙 Slime Tool — Addon Xúc Tu Rig Sẵn cho Blender
+# Slime Tool — Addon Xúc Tu Rig Sẵn cho Blender
 
 [![Blender](https://img.shields.io/badge/Blender-5.0%2B-orange?logo=blender&logoColor=white)](https://www.blender.org/)
 [![Release](https://img.shields.io/github/v/release/Nhat-Dep/slime-tool?label=Phi%C3%AAn%20b%E1%BA%A3n&color=blue)](https://github.com/Nhat-Dep/slime-tool/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Nhat-Dep/slime-tool/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=brightgreen)](https://github.com/Nhat-Dep/slime-tool/releases)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-green.svg)](LICENSE)
 
-> **Slime Tool** là bộ công cụ slime cho **Blender 5.0+**, khởi đầu với công cụ tạo **xúc tu rig sẵn (Pre-rigged Tentacles)** có vòng điều khiển bám theo thân, mở rộng chiều dài vô hạn, kéo giãn, mọc dọc theo đường cong, tự động uốn sóng 3D và hỗ trợ bake xương xuất FBX.
->
-> *Phát triển từ công cụ xúc tu tích hợp của **DaskToon** và tương thích ngược dữ liệu (`Armature.dasktoon_tentacle`) giữa file DaskToon và file Blender.*
+**Slime Tool** là bộ công cụ slime cho **Blender 5.0+**, khởi đầu với công cụ tạo **xúc tu rig sẵn (Pre-rigged Tentacles)** có vòng điều khiển bám theo thân, mở rộng chiều dài vô hạn, kéo giãn, mọc dọc theo đường cong, tự động uốn sóng 3D và hỗ trợ bake xương xuất FBX.
+
+*Phát triển từ công cụ xúc tu tích hợp của **DaskToon** và tương thích ngược dữ liệu (`Armature.dasktoon_tentacle`) giữa file DaskToon và file Blender.*
 
 ---
 
-## 📥 Tải về (Miễn phí)
+## Tải về
 
-👉 **[Tải bản mới nhất tại trang Releases (`slime_tool-1.0.0.zip`)](https://github.com/Nhat-Dep/slime-tool/releases/latest)**
+**[Tải bản mới nhất tại trang Releases (`slime_tool-1.0.0.zip`)](https://github.com/Nhat-Dep/slime-tool/releases/latest)**
 
-> **Mẹo nhận thông báo khi có bản cập nhật mới:** Bấm nút **Watch → Custom → Releases** ở góc trên cùng bên phải trang GitHub này để nhận email tự động mỗi khi ra bản update!
+> **Nhận thông báo khi có bản cập nhật:** Bấm **Watch → Custom → Releases** ở góc trên bên phải trang GitHub này.
 
 ---
 
-## 🎬 Video Demo
+## Video Demo
 
-- 🎥 **[Slime Tool — Demo 1 (`slime_tool_demo_1.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_1.mp4)**
-- 🎥 **[Slime Tool — Demo 2 (`slime_tool_demo_2.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_2.mp4)**
+- **[Slime Tool — Demo 1 (`slime_tool_demo_1.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_1.mp4)**
+- **[Slime Tool — Demo 2 (`slime_tool_demo_2.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_2.mp4)**
 
 *(Xem đầy đủ các tệp tải về tại trang [Releases v1.0.0](https://github.com/Nhat-Dep/slime-tool/releases/tag/v1.0.0).)*
 
-<!-- Nếu sau này bạn up video lên YouTube, bỏ comment dòng dưới và thay VIDEO_ID để hiện thumbnail bấm xem ngay trên GitHub:
-[![Xem Demo trên YouTube](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
--->
-
 ---
 
-## ✨ Tính năng chính (v1.0.0)
+## Tính năng chính (v1.0.0)
 
 - **Tạo nhanh 1 click (`Add > Tentacle`):** Tự động sinh trọn bộ **Path Curve + Rig điều khiển (`CTRL_*`) + Chuỗi xương Spline IK (`DEF_*`) + Mesh xúc tu**.
 - **Mở rộng Path vô hạn:** Chuyển nhanh sang `Edit Path` để vẽ hoặc extrude dài tùy ý, sau đó bấm `Finish Path and Sync` để đồng bộ lại toàn bộ xương và mesh.
 - **Điều khiển trực quan:**
   - Chỉnh nhanh **Length** (chiều dài) và **Level** (số vòng điều khiển tăng theo cấp số nhân: 1, 2, 4, 8...).
-  - **Tip Pulls Body & Base Stiffness:** Chỉ cần kéo/xoay xương đầu mút (`Tip`) là cả thân xúc tu uốn cong tự nhiên theo.
-  - **Lock Segments:** Khóa cố định từng đốt hoặc khóa từ gốc (`Lock Selected`, `Lock From Root`, `Unlock All`) để tạo dáng chính xác mà không bị xô lệch phần thân.
+  - **Tip Pulls Body & Base Stiffness:** Kéo/xoay xương đầu mút (`Tip`) để cả thân xúc tu uốn cong tự nhiên theo.
+  - **Lock Segments:** Khóa cố định từng đốt hoặc khóa từ gốc (`Lock Selected`, `Lock From Root`, `Unlock All`) để tạo dáng chính xác mà không làm xô lệch phần thân.
 - **2 chế độ chiều dài:**
   - **Stretch to Path:** Kéo giãn mượt theo đường cong (hỗ trợ bật/tắt `Stretch` kiểu dây thừng và `Preserve Volume` giữ thể tích).
   - **Grow Along Path:** Tạo hiệu ứng xúc tu mọc/trượt dọc theo đường cong từ `0%` đến `100%`.
 - **Tùy biến hình dáng & giữ nguyên vật liệu:**
-  - **Smooth Tube:** Tạo ống thuôn mượt (tùy chỉnh số cạnh tròn `Radial Sides`, bán kính gốc/ngọn, độ thuôn `Taper Curve`, bo tròn đầu `Round Ends`).
+  - **Smooth Tube:** Tạo ống thuôn mượt (tùy chỉnh `Radial Sides`, bán kính gốc/ngọn, `Taper Curve`, `Round Ends`).
   - **Custom Segment:** Lặp bất kỳ mesh tự thiết kế nào dọc theo thân xúc tu (hỗ trợ trục `+X / +Y / +Z` và hàn mí `Weld Segment Seams`).
-  - **Giữ nguyên Material** khi bạn kéo dài hoặc Sync lại path.
+  - **Giữ nguyên Material** khi kéo dài hoặc Sync lại path.
 - **Auto Wave (Tự uốn sóng 3D):** Cộng thêm chuyển động uốn lượn tự động (`Amplitude`, `Speed`, `Frequency`, `3D Swirl`) chồng mượt lên pose điều khiển bằng tay.
 - **Bake & Xuất FBX:** Tích hợp nút **Bake to Bones** để nướng chuyển động Spline IK, Growth và Auto Wave thành keyframe trên xương deform (`Root` + `DEF_*`), sẵn sàng xuất sang game engine / FBX.
 
 ---
 
-## 🛠️ Hướng dẫn cài đặt
+## Hướng dẫn cài đặt
 
 **Yêu cầu:** Blender **5.0.0** trở lên.
 
@@ -65,15 +61,14 @@
 2. Bấm biểu tượng mũi tên xuống (`⌄`) ở góc trên bên phải → chọn **Install from Disk...**
 3. Chọn file **`slime_tool-1.0.0.zip`** → bấm **Install from Disk**.
 
-*(Lưu ý: Nếu bạn đang dùng trực tiếp phần mềm **DaskToon**, addon sẽ tự phát hiện và không xung đột với công cụ xúc tu tích hợp sẵn.)*
+*(Lưu ý: Nếu dùng trực tiếp phần mềm **DaskToon**, addon sẽ tự phát hiện và không xung đột với công cụ xúc tu tích hợp sẵn.)*
 
 ---
 
-## 📖 Hướng dẫn sử dụng nhanh
+## Hướng dẫn sử dụng nhanh
 
 1. Ở **Object Mode**, nhấn `Shift + A` → chọn **Tentacle** *(hoặc `Shift + A` → Armature → Tentacle)*.
-2. Chọn xúc tu (Armature, Mesh hoặc Path đều được), mở bảng điều khiển tại:
-   **Properties (cột bên phải) → Object Data (biểu tượng xanh lá) → mục `Tentacle`**.
+2. Chọn xúc tu (Armature, Mesh hoặc Path), mở bảng điều khiển tại **Properties → Object Data → mục `Tentacle`**.
 3. **Tạo dáng nhanh:** Bấm **Pose Controls** (vào Pose Mode và chọn sẵn xương đầu mút) → nhấn `G` hoặc `R` để kéo cả thân xúc tu uốn cong theo.
 4. **Sửa / Kéo dài đường cong:** Bấm **Edit Path** → chọn điểm cuối rồi nhấn `E` để kéo dài path → bấm **Finish Path and Sync** để cập nhật rig và mesh.
 5. **Bật sóng tự động:** Tick vào tiêu đề mục **Auto Wave** rồi nhấn `Space` để xem chuyển động.
@@ -81,11 +76,9 @@
 
 ---
 
-## ☕ Ủng hộ phát triển tool (Donate tùy tâm)
+## Ủng hộ phát triển tool (Donate tùy tâm)
 
-**Slime Tool** được chia sẻ **miễn phí** và sẽ tiếp tục được cập nhật thêm tính năng mới. Nếu tool giúp bạn tiết kiệm thời gian làm việc, bạn có thể ủng hộ tác giả một ly cà phê (tùy tâm, 0% phí trung gian):
-
-### 🇻🇳 Ủng hộ tại Việt Nam (MoMo / VietQR — 0% phí)
+**Slime Tool** được chia sẻ miễn phí và tiếp tục được cập nhật thêm tính năng mới. Nếu tool giúp bạn tiết kiệm thời gian làm việc, bạn có thể ủng hộ tác giả tùy tâm (0% phí trung gian):
 
 <p align="center">
   <img src="assets/vietqr.png" alt="Mã MoMo / VietQR ủng hộ Slime Tool - HUYNH NHAT NAM" width="380" />
@@ -95,14 +88,9 @@
   <sub>Quét trực tiếp bằng app <b>MoMo</b> hoặc bất kỳ app ngân hàng nào (VietQR / Napas 247) · Nội dung CK gợi ý: <code>Ung ho Slime Tool</code></sub>
 </p>
 
-<!-- Nếu sau này bạn bật GitHub Sponsors hoặc PayPal.Me cho khách quốc tế, mở comment bên dưới:
-### 🌍 Quốc tế
-- **GitHub Sponsors:** https://github.com/sponsors/Nhat-Dep
--->
-
 ---
 
-## 📋 Lịch sử cập nhật (Changelog)
+## Lịch sử cập nhật (Changelog)
 
 ### `v1.0.0`
 - Ra mắt bản phát hành đầu tiên của **Slime Tool** cho **Blender 5.0+**.
@@ -111,11 +99,11 @@
 
 ---
 
-## 🐛 Báo lỗi & Góp ý tính năng
+## Báo lỗi & Góp ý
 
-Nếu gặp lỗi hoặc muốn đề xuất tính năng mới cho bản cập nhật tiếp theo, hãy mở một ticket tại mục **[Issues](https://github.com/Nhat-Dep/slime-tool/issues)** (nhớ ghi kèm phiên bản Blender bạn đang dùng).
+Nếu gặp lỗi hoặc muốn đề xuất tính năng mới, hãy mở ticket tại mục **[Issues](https://github.com/Nhat-Dep/slime-tool/issues)** (kèm phiên bản Blender đang dùng).
 
-## 📄 Bản quyền
+## Bản quyền
 
 Phát hành theo giấy phép **GNU General Public License v2.0 or later (`GPL-2.0-or-later`)** — xem chi tiết tại file [LICENSE](LICENSE).  
 Copyright © 2026 **DaskToon Authors**.
