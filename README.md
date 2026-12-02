@@ -28,26 +28,6 @@
 
 ---
 
-## Tính năng chính (v1.0.0)
-
-- **Tạo nhanh 1 click (`Add > Tentacle`):** Tự động sinh trọn bộ **Path Curve + Rig điều khiển (`CTRL_*`) + Chuỗi xương Spline IK (`DEF_*`) + Mesh xúc tu**.
-- **Mở rộng Path vô hạn:** Chuyển nhanh sang `Edit Path` để vẽ hoặc extrude dài tùy ý, sau đó bấm `Finish Path and Sync` để đồng bộ lại toàn bộ xương và mesh.
-- **Điều khiển trực quan:**
-  - Chỉnh nhanh **Length** (chiều dài) và **Level** (số vòng điều khiển tăng theo cấp số nhân: 1, 2, 4, 8...).
-  - **Tip Pulls Body & Base Stiffness:** Kéo/xoay xương đầu mút (`Tip`) để cả thân xúc tu uốn cong tự nhiên theo.
-  - **Lock Segments:** Khóa cố định từng đốt hoặc khóa từ gốc (`Lock Selected`, `Lock From Root`, `Unlock All`) để tạo dáng chính xác mà không làm xô lệch phần thân.
-- **2 chế độ chiều dài:**
-  - **Stretch to Path:** Kéo giãn mượt theo đường cong (hỗ trợ bật/tắt `Stretch` kiểu dây thừng và `Preserve Volume` giữ thể tích).
-  - **Grow Along Path:** Tạo hiệu ứng xúc tu mọc/trượt dọc theo đường cong từ `0%` đến `100%`.
-- **Tùy biến hình dáng & giữ nguyên vật liệu:**
-  - **Smooth Tube:** Tạo ống thuôn mượt (tùy chỉnh `Radial Sides`, bán kính gốc/ngọn, `Taper Curve`, `Round Ends`).
-  - **Custom Segment:** Lặp bất kỳ mesh tự thiết kế nào dọc theo thân xúc tu (hỗ trợ trục `+X / +Y / +Z` và hàn mí `Weld Segment Seams`).
-  - **Giữ nguyên Material** khi kéo dài hoặc Sync lại path.
-- **Auto Wave (Tự uốn sóng 3D):** Cộng thêm chuyển động uốn lượn tự động (`Amplitude`, `Speed`, `Frequency`, `3D Swirl`) chồng mượt lên pose điều khiển bằng tay.
-- **Bake & Xuất FBX:** Tích hợp nút **Bake to Bones** để nướng chuyển động Spline IK, Growth và Auto Wave thành keyframe trên xương deform (`Root` + `DEF_*`), sẵn sàng xuất sang game engine / FBX.
-
----
-
 ## Hướng dẫn cài đặt
 
 **Yêu cầu:** Blender **5.0.0** trở lên.
