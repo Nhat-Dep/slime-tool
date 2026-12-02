@@ -83,26 +83,15 @@
 
 **Slime Tool** được chia sẻ **miễn phí** và sẽ tiếp tục được cập nhật thêm tính năng mới. Nếu tool giúp bạn tiết kiệm thời gian làm việc, bạn có thể ủng hộ tác giả một ly cà phê (tùy tâm, 0% phí trung gian):
 
-### 🇻🇳 Ủng hộ tại Việt Nam (Chuyển khoản / VietQR)
+### 🇻🇳 Ủng hộ tại Việt Nam (MoMo / VietQR — 0% phí)
 
-<!--
-HƯỚNG DẪN THÊM ẢNH VIETQR (chỉ mất 30 giây trên web GitHub):
-1. Vào thư mục assets/ trên repo này -> bấm "Add file" -> "Upload files" -> tải ảnh QR tài khoản ngân hàng phụ của bạn lên với tên vietqr.png rồi Commit.
-2. Mở sửa file README.md này, bỏ 2 dòng ghi chú HTML bao quanh thẻ <img> bên dưới, rồi điền thông tin tài khoản phụ nếu muốn.
--->
-
-<!--
 <p align="center">
-  <img src="assets/vietqr.png" alt="Mã VietQR ủng hộ tác giả" width="260" />
+  <img src="assets/vietqr.png" alt="Mã MoMo / VietQR ủng hộ Slime Tool - HUYNH NHAT NAM" width="320" />
 </p>
--->
 
-| Thông tin | Chi tiết |
-| :--- | :--- |
-| **Ngân hàng** | *(Đang cập nhật — bạn điền tên ngân hàng vào đây)* |
-| **Số tài khoản** | *(Đang cập nhật — nên dùng tài khoản phụ)* |
-| **Chủ tài khoản** | *(Đang cập nhật)* |
-| **Nội dung CK** | `Ung ho Slime Tool` |
+<p align="center">
+  <sub>Quét trực tiếp bằng app <b>MoMo</b> hoặc bất kỳ app ngân hàng nào (VietQR / Napas 247) · Nội dung CK gợi ý: <code>Ung ho Slime Tool</code></sub>
+</p>
 
 <!-- Nếu sau này bạn bật GitHub Sponsors hoặc PayPal.Me cho khách quốc tế, mở comment bên dưới:
 ### 🌍 Quốc tế
