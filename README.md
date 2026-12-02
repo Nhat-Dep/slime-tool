@@ -86,7 +86,7 @@
 ### 🇻🇳 Ủng hộ tại Việt Nam (MoMo / VietQR — 0% phí)
 
 <p align="center">
-  <img src="assets/vietqr.png" alt="Mã MoMo / VietQR ủng hộ Slime Tool - HUYNH NHAT NAM" width="320" />
+  <img src="assets/vietqr.png" alt="Mã MoMo / VietQR ủng hộ Slime Tool - HUYNH NHAT NAM" width="380" />
 </p>
 
 <p align="center">
