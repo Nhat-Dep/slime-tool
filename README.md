@@ -65,14 +65,9 @@
 
 ---
 
-## Hướng dẫn sử dụng nhanh
+## Cách sử dụng
 
-1. Ở **Object Mode**, nhấn `Shift + A` → chọn **Tentacle** *(hoặc `Shift + A` → Armature → Tentacle)*.
-2. Chọn xúc tu (Armature, Mesh hoặc Path), mở bảng điều khiển tại **Properties → Object Data → mục `Tentacle`**.
-3. **Tạo dáng nhanh:** Bấm **Pose Controls** (vào Pose Mode và chọn sẵn xương đầu mút) → nhấn `G` hoặc `R` để kéo cả thân xúc tu uốn cong theo.
-4. **Sửa / Kéo dài đường cong:** Bấm **Edit Path** → chọn điểm cuối rồi nhấn `E` để kéo dài path → bấm **Finish Path and Sync** để cập nhật rig và mesh.
-5. **Bật sóng tự động:** Tick vào tiêu đề mục **Auto Wave** rồi nhấn `Space` để xem chuyển động.
-6. **Xuất animation:** Mở mục **Export and Bake** → bấm **Bake to Bones** chọn khung hình đầu/cuối trước khi xuất FBX.
+Xem video là biết =]]
 
 ---
 
