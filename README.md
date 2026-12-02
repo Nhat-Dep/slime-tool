@@ -21,8 +21,10 @@
 
 ## 🎬 Video Demo
 
-- 🎥 **Demo 1:** Tải/xem `Screen Recording 2026-12-02 193140.mp4` trong mục **[Releases v1.0.0](https://github.com/Nhat-Dep/slime-tool/releases/tag/v1.0.0)**
-- 🎥 **Demo 2:** Tải/xem `Screen Recording 2026-12-02 193439.mp4` trong mục **[Releases v1.0.0](https://github.com/Nhat-Dep/slime-tool/releases/tag/v1.0.0)**
+- 🎥 **[Slime Tool — Demo 1 (`slime_tool_demo_1.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_1.mp4)**
+- 🎥 **[Slime Tool — Demo 2 (`slime_tool_demo_2.mp4`)](https://github.com/Nhat-Dep/slime-tool/releases/download/v1.0.0/slime_tool_demo_2.mp4)**
+
+*(Xem đầy đủ các tệp tải về tại trang [Releases v1.0.0](https://github.com/Nhat-Dep/slime-tool/releases/tag/v1.0.0).)*
 
 <!-- Nếu sau này bạn up video lên YouTube, bỏ comment dòng dưới và thay VIDEO_ID để hiện thumbnail bấm xem ngay trên GitHub:
 [![Xem Demo trên YouTube](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
