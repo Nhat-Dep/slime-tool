@@ -5,7 +5,7 @@
 [![Downloads](https://img.shields.io/github/downloads/Nhat-Dep/slime-tool/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=brightgreen)](https://github.com/Nhat-Dep/slime-tool/releases)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-green.svg)](LICENSE)
 
-Bộ công cụ slime cho **Blender 5.0+**, tương thích dữ liệu với **DaskToon**.
+Slime tool Addon cho phép bạn tạo ra các xúc tu 1 cách dễ hơn =Đ
 
 ## Tải về
 
@@ -15,13 +15,15 @@ Bộ công cụ slime cho **Blender 5.0+**, tương thích dữ liệu với **D
 
 ## Cài đặt
 
-Yêu cầu **Blender 5.0+**. Tải file `.zip` (không giải nén) rồi kéo thả trực tiếp vào cửa sổ Blender, hoặc vào `Edit > Preferences > Get Extensions > Install from Disk...`.
+Blender 5.0+, tải file `.zip` (không giải nén) rồi kéo thả trực tiếp vào cửa sổ Blender là xong.
 
 ## Cách sử dụng
 
 Xem video là biết =]]
 
 ## Ủng hộ (Donate tùy tâm)
+
+Thấy tiện thì ủng hộ ly cà phê, ko thì cứ dùng thoải mái =vv
 
 <p align="center">
   <img src="assets/vietqr.png" alt="Mã MoMo / VietQR ủng hộ Slime Tool - HUYNH NHAT NAM" width="380" />
